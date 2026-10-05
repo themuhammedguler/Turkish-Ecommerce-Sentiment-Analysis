@@ -1,0 +1,23 @@
+# Datasets (CSV & ZIP)
+*.csv
+*.zip
+
+# Checkpoints and models
+results_*/
+logs_*/
+checkpoint-*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS metadata
+.DS_Store
+Thumbs.db
