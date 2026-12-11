@@ -75,15 +75,9 @@ All three architectures were trained on identical stratified splits (`Train: 9,4
 
 ## 🏗️ Pipeline Architecture
 
-```mermaid
-flowchart LR
-    A["Raw CSV<br/>15,170 reviews"] --> B["Deduplication &<br/>Conflict Removal<br/>13,464 clean"]
-    B --> C["Stratified Split<br/>70 / 15 / 15<br/>0% leakage"]
-    C --> D["Per-Model AutoTokenizer<br/>Dynamic Padding (max 128)"]
-    D --> E["Fine-Tuning (FP16)<br/>BERTurk · XLM-R · DistilBERT"]
-    E --> F["Selection by<br/>Val Macro-F1"]
-    F --> G["Hold-Out Test,<br/>Error Analysis &<br/>Saved Best Model"]
-```
+<p align="center">
+  <img src="assets/pipeline.svg" alt="End-to-End NLP Pipeline Architecture" width="100%" />
+</p>
 
 ### Key Engineering Principles
 - **Zero Data Leakage:** Drops **1,606 exact duplicate rows** and **50 unique reviews with conflicting sentiment labels** (100 rows) *before* stratified splitting, enforced via explicit disjoint-set assertions.
@@ -212,6 +206,8 @@ Turkish-Ecommerce-Sentiment-Analysis/
 │   ├── banner.svg
 │   ├── class_distribution.png
 │   ├── model_comparison.png
+│   ├── pipeline.svg
+│   ├── pipeline_tr.svg
 │   ├── review_length_distribution.png
 │   └── top_words_by_sentiment.png
 ├── turkish_ecommerce_sentiment_analysis.ipynb

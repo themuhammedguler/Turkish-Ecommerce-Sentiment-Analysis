@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="314" viewBox="0 0 1200 314" role="img" aria-label="Uçtan Uca NLP Boru Hattı Mimarisi">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C38"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="1200" height="314" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <rect width="1200" height="314" fill="url(#bg-grad)"/>
+    <rect width="1200" height="314" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accent-bar)"/>
+
+    <!-- Header label -->
+    <text x="50" y="32" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.4">UÇTAN UCA NLP BORU HATTI MİMARİSİ</text>
+    <text x="1150" y="32" text-anchor="end" fill="#64748B" font-size="11.5" font-weight="600">Sıfır Sızıntı · Model Bazlı Tokenizasyon · Macro-F1 Seçimi</text>
+
+    <!-- ROW 1 CONNECTOR ARROWS -->
+    <line x1="298" y1="95" x2="328" y2="95" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="582" y1="95" x2="612" y2="95" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="866" y1="95" x2="896" y2="95" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- ROW 1 -> ROW 2 STEPPED CONNECTOR -->
+    <path d="M 1026 142 L 1026 157 Q 1026 164 1019 164 L 227 164 Q 220 164 220 171 L 220 182" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+
+    <!-- ROW 2 CONNECTOR ARROWS -->
+    <line x1="390" y1="234" x2="424" y2="234" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="770" y1="234" x2="804" y2="234" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- CARD 01 -->
+    <g transform="translate(50, 48)">
+      <rect width="248" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="248" height="3" rx="1.5" fill="#38BDF8"/>
+      <rect x="14" y="14" width="28" height="20" rx="6" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="28" y="28" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="800">01</text>
+      <text x="50" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Ham Veri Seti</text>
+      <text x="14" y="56" fill="#E2E8F0" font-size="13" font-weight="600">15.170 Yorum</text>
+      <text x="14" y="76" fill="#94A3B8" font-size="11.5">Kaggle Input · Yerel · kagglehub</text>
+    </g>
+
+    <!-- CARD 02 -->
+    <g transform="translate(334, 48)">
+      <rect width="248" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="248" height="3" rx="1.5" fill="#38BDF8"/>
+      <rect x="14" y="14" width="28" height="20" rx="6" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="28" y="28" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="800">02</text>
+      <text x="50" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Sızıntısız Temizlik</text>
+      <text x="14" y="56" fill="#E2E8F0" font-size="13" font-weight="600">13.464 Tekil Satır</text>
+      <text x="14" y="76" fill="#94A3B8" font-size="11.5">-1.606 kopya · -50 çelişkili etiket</text>
+    </g>
+
+    <!-- CARD 03 -->
+    <g transform="translate(618, 48)">
+      <rect width="248" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="248" height="3" rx="1.5" fill="#818CF8"/>
+      <rect x="14" y="14" width="28" height="20" rx="6" fill="#6366F1" fill-opacity="0.22" stroke="#818CF8" stroke-opacity="0.55"/>
+      <text x="28" y="28" text-anchor="middle" fill="#A5B4FC" font-size="11" font-weight="800">03</text>
+      <text x="50" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Katmanlı Bölme</text>
+      <text x="14" y="56" fill="#E2E8F0" font-size="13" font-weight="600">%70 / %15 / %15</text>
+      <text x="14" y="76" fill="#94A3B8" font-size="11.5">9.424 · 2.020 · 2.020 (%0 çakışma)</text>
+    </g>
+
+    <!-- CARD 04 -->
+    <g transform="translate(902, 48)">
+      <rect width="248" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="248" height="3" rx="1.5" fill="#818CF8"/>
+      <rect x="14" y="14" width="28" height="20" rx="6" fill="#6366F1" fill-opacity="0.22" stroke="#818CF8" stroke-opacity="0.55"/>
+      <text x="28" y="28" text-anchor="middle" fill="#A5B4FC" font-size="11" font-weight="800">04</text>
+      <text x="50" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Model Bazlı Tokenizer</text>
+      <text x="14" y="56" fill="#E2E8F0" font-size="13" font-weight="600">Yerel AutoTokenizer</text>
+      <text x="14" y="76" fill="#94A3B8" font-size="11.5">Dinamik padding · max_length=128</text>
+    </g>
+
+    <!-- CARD 05 -->
+    <g transform="translate(50, 188)">
+      <rect width="340" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#A78BFA"/>
+      <rect x="16" y="14" width="28" height="20" rx="6" fill="#8B5CF6" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.55"/>
+      <text x="30" y="28" text-anchor="middle" fill="#C4B5FD" font-size="11" font-weight="800">05</text>
+      <text x="54" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Çoklu Model Eğitimi (FP16)</text>
+      <text x="16" y="56" fill="#E2E8F0" font-size="13" font-weight="600">BERTurk · XLM-RoBERTa · DistilBERT-m</text>
+      <text x="16" y="76" fill="#94A3B8" font-size="11.5">3 epoch · LR 2e-5 · batch 16 · %10 warmup</text>
+    </g>
+
+    <!-- CARD 06 -->
+    <g transform="translate(430, 188)">
+      <rect width="340" height="94" rx="12" fill="#1E293B" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+      <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#34D399"/>
+      <rect x="16" y="14" width="28" height="20" rx="6" fill="#10B981" fill-opacity="0.2" stroke="#34D399" stroke-opacity="0.55"/>
+      <text x="30" y="28" text-anchor="middle" fill="#34D399" font-size="11" font-weight="800">06</text>
+      <text x="54" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Yansız Model Seçimi</text>
+      <text x="16" y="56" fill="#E2E8F0" font-size="13" font-weight="600">Doğrulama Macro-F1 Kriteri</text>
+      <text x="16" y="76" fill="#94A3B8" font-size="11.5">%9,3 Nötr azınlık sınıfına duyarlı seçim</text>
+    </g>
+
+    <!-- CARD 07 (Winner Output) -->
+    <g transform="translate(810, 188)">
+      <rect width="340" height="94" rx="12" fill="#132A2E" fill-opacity="0.95" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#10B981"/>
+      <rect x="16" y="14" width="28" height="20" rx="6" fill="#10B981" fill-opacity="0.25" stroke="#34D399" stroke-opacity="0.7"/>
+      <text x="30" y="28" text-anchor="middle" fill="#34D399" font-size="11" font-weight="800">07</text>
+      <text x="54" y="28.5" fill="#F8FAFC" font-size="13.5" font-weight="700">Test, Hata Analizi &amp; Model Kaydı</text>
+      <text x="16" y="56" fill="#34D399" font-size="13" font-weight="700">%93.02 Doğruluk · 0.8632 Macro-F1</text>
+      <text x="16" y="76" fill="#CBD5E1" font-size="11.5">En iyi BERTurk ./saved_model/best_model</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="312.5" rx="15.5" fill="none" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
+  </g>
+</svg>

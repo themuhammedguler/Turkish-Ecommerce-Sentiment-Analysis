@@ -75,15 +75,9 @@ Gerçek Türkçe e-ticaret müşteri yorumları üzerinde **3 sınıflı duygu a
 
 ## 🏗️ Boru Hattı Mimarisi
 
-```mermaid
-flowchart LR
-    A["Ham CSV<br/>15.170 yorum"] --> B["Kopya ve Çelişki<br/>Temizliği<br/>13.464 tekil"]
-    B --> C["Katmanlı Bölme<br/>70 / 15 / 15<br/>%0 sızıntı"]
-    C --> D["Model Bazlı Tokenizer<br/>Dinamik Padding (max 128)"]
-    D --> E["Fine-Tuning (FP16)<br/>BERTurk · XLM-R · DistilBERT"]
-    E --> F["Doğrulama Macro-F1<br/>ile En İyi Seçim"]
-    F --> G["Test Değerlendirme,<br/>Hata Analizi &<br/>Model Kaydı"]
-```
+<p align="center">
+  <img src="assets/pipeline_tr.svg" alt="Uçtan Uca NLP Boru Hattı Mimarisi" width="100%" />
+</p>
 
 ### Öne Çıkan Mühendislik İlkeleri
 - **Sıfır Veri Sızıntısı:** Katmanlı bölme işleminden *önce* **1.606 birebir kopya satır** ve **çelişkili etikete sahip 50 tekil yorum** (100 satır) temizlenir; kümeler arası sıfır çakışma `assert` kontrolleriyle garanti altına alınır.
@@ -212,6 +206,8 @@ Turkish-Ecommerce-Sentiment-Analysis/
 │   ├── banner.svg
 │   ├── class_distribution.png
 │   ├── model_comparison.png
+│   ├── pipeline.svg
+│   ├── pipeline_tr.svg
 │   ├── review_length_distribution.png
 │   └── top_words_by_sentiment.png
 ├── turkish_ecommerce_sentiment_analysis.ipynb
