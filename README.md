@@ -3,7 +3,7 @@
 <h1>Turkish E-Commerce Sentiment Analysis</h1>
 
 <p>
-  <strong>Fair, leak-free 3-class sentiment classification benchmark on Turkish e-commerce reviews using BERTurk, XLM-RoBERTa &amp; DistilBERT.</strong>
+  <strong>Fair, leak-free 3-class sentiment classification benchmark on Turkish e-commerce reviews<br />using BERTurk, XLM&#8209;RoBERTa &amp; DistilBERT.</strong>
 </p>
 
 <br />

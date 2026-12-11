@@ -3,7 +3,7 @@
 <h1>Turkish E-Commerce Sentiment Analysis</h1>
 
 <p>
-  <strong>BERTurk, XLM-RoBERTa ve DistilBERT ile Türkçe e-ticaret yorumlarında sızıntısız, adil 3 sınıflı duygu analizi karşılaştırması.</strong>
+  <strong>BERTurk, XLM&#8209;RoBERTa ve DistilBERT ile Türkçe e-ticaret yorumlarında<br />sızıntısız, adil 3 sınıflı duygu analizi karşılaştırması.</strong>
 </p>
 
 <br />
