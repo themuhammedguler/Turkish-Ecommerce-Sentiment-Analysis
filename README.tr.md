@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Transformer Modelleri ile Türkçe E-Ticaret Duygu Analizi" width="100%" />
+<h1>Turkish E-Commerce Sentiment Analysis</h1>
 
-<br /><br />
+<p>
+  <strong>BERTurk, XLM-RoBERTa ve DistilBERT ile Türkçe e-ticaret yorumlarında sızıntısız, adil 3 sınıflı duygu analizi karşılaştırması.</strong>
+</p>
+
+<br />
 
 <a href="https://www.kaggle.com/code/themuhammedguler/turkish-e-commerce-sentiment-analysis">
   <img src="https://img.shields.io/badge/Kaggle-Notebook%20A%C3%A7-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Notebook" />
@@ -203,7 +207,6 @@ for review, pred in zip(reviews, classifier(reviews, truncation=True, max_length
 ```text
 Turkish-Ecommerce-Sentiment-Analysis/
 ├── assets/
-│   ├── banner.svg
 │   ├── class_distribution.png
 │   ├── model_comparison.png
 │   ├── pipeline.svg

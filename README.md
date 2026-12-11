@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Turkish E-Commerce Sentiment Analysis with Transformers" width="100%" />
+<h1>Turkish E-Commerce Sentiment Analysis</h1>
 
-<br /><br />
+<p>
+  <strong>Fair, leak-free 3-class sentiment classification benchmark on Turkish e-commerce reviews using BERTurk, XLM-RoBERTa &amp; DistilBERT.</strong>
+</p>
+
+<br />
 
 <a href="https://www.kaggle.com/code/themuhammedguler/turkish-e-commerce-sentiment-analysis">
   <img src="https://img.shields.io/badge/Kaggle-View%20Notebook-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Notebook" />
@@ -203,7 +207,6 @@ for review, pred in zip(reviews, classifier(reviews, truncation=True, max_length
 ```text
 Turkish-Ecommerce-Sentiment-Analysis/
 ├── assets/
-│   ├── banner.svg
 │   ├── class_distribution.png
 │   ├── model_comparison.png
 │   ├── pipeline.svg
