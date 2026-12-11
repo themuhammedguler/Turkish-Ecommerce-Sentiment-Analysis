@@ -18,6 +18,7 @@ A reproducible, end-to-end NLP benchmark comparing three Transformer architectur
 ## Project Overview
 
 - **Task:** 3-Class Sentiment Classification (`0`: Negative / *Olumsuz*, `1`: Positive / *Olumlu*, `2`: Neutral / *Nötr*)
+- **Best Model:** **`dbmdz/bert-base-turkish-cased` (BERTurk)** — **93.02% Test Accuracy** | **0.8632 Macro-F1**
 - **Benchmarked Models:**
   - `dbmdz/bert-base-turkish-cased` (**BERTurk**) — Turkish-specific BERT pretrained on Turkish corpora
   - `distilbert-base-multilingual-cased` — Lightweight multilingual DistilBERT
@@ -65,15 +66,17 @@ Notice how context-dependent terms such as `tavsiye` (*"tavsiye ederim"* vs. *"t
 
 ## Model Benchmark Results
 
-All models are trained on identical stratified splits (`Train: 9,424`, `Val: 2,020`, `Test: 2,020`) for `3` epochs (`learning_rate=2e-5`, `batch_size=16`, `max_length=128`, dynamic padding, `fp16`), with the best checkpoint selected by Validation Macro-F1.
-
-> **Status — Pending Post-Fix GPU Run:** Earlier benchmark numbers were retired after fixing two critical experimental bugs (shared BERTurk tokenizer across all models and duplicate train/test leakage). Run [`turkish_ecommerce_sentiment_analysis.ipynb`](turkish_ecommerce_sentiment_analysis.ipynb) on Kaggle or Colab GPU; Section 9 prints the exact ready-to-paste Markdown table below.
+All models were trained on identical stratified splits (`Train: 9,424`, `Val: 2,020`, `Test: 2,020`) for `3` epochs (`learning_rate=2e-5`, `batch_size=16`, `max_length=128`, dynamic padding, `fp16`) on Kaggle GPU, with the best checkpoint selected by Validation Macro-F1:
 
 | Model | Test Accuracy | Precision (Macro) | Recall (Macro) | F1-Score (Macro) | Train Time |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `dbmdz/bert-base-turkish-cased` | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
-| `distilbert-base-multilingual-cased` | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
-| `xlm-roberta-base` | *TBD* | *TBD* | *TBD* | *TBD* | *TBD* |
+| 🥇 **`dbmdz/bert-base-turkish-cased`** | **93.02%** | **0.8562** | **0.8714** | **0.8632** | 279.9s |
+| 🥈 `xlm-roberta-base` | 91.44% | 0.8332 | 0.8510 | 0.8412 | 476.0s |
+| 🥉 `distilbert-base-multilingual-cased` | 88.42% | 0.7940 | 0.8021 | 0.7979 | 247.3s |
+
+> **Key Takeaway:** Domain-specific **BERTurk** outperforms multilingual **XLM-RoBERTa** by **+2.20 Macro-F1 points** (+1.58% Accuracy) while training **1.7× faster** (279.9s vs. 476.0s), and beats **DistilBERT-multilingual** by **+6.53 Macro-F1 points**.
+
+![Model Benchmark Comparison](assets/model_comparison.png)
 
 ---
 
@@ -129,6 +132,7 @@ for review, result in zip(reviews, classifier(reviews)):
 Turkish-Ecommerce-Sentiment-Analysis/
 ├── assets/
 │   ├── class_distribution.png
+│   ├── model_comparison.png
 │   ├── review_length_distribution.png
 │   └── top_words_by_sentiment.png
 ├── turkish_ecommerce_sentiment_analysis.ipynb
