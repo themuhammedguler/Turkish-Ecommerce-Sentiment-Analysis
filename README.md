@@ -86,7 +86,7 @@ All three architectures were trained on identical stratified splits (`Train: 9,4
 ### Key Engineering Principles
 - **Zero Data Leakage:** Drops **1,606 exact duplicate rows** and **50 unique reviews with conflicting sentiment labels** (100 rows) *before* stratified splitting, enforced via explicit disjoint-set assertions.
 - **Fair Per-Model Tokenization:** Each model reloads its own `AutoTokenizer` inside the benchmark loop so every architecture receives valid vocabulary IDs and special tokens.
-- **Cased-Transformer Fidelity:** Preserves Turkish casing<br />(`İ/ı/Ö/Ü/Ş/Ç/Ğ`) and sentiment-bearing punctuation (`!`, `?`) rather than destructively lowercasing for cased Transformers.
+- **Cased-Transformer Fidelity:** Preserves Turkish casing (`İ/ı/Ö/Ü/Ş/Ç/Ğ`) and sentiment-bearing punctuation<br />(`!`, `?`) rather than destructively lowercasing for cased Transformers.
 - **Imbalance-Aware Selection:** Prioritizes **Macro-F1** so the minority `Neutral` class (9.3%) is properly weighted alongside `Negative` and `Positive`.
 - **Portable & Modern:** Tested on Hugging Face `transformers` v5 (Kaggle GPU) and compatible with v4.46+, resolving the dataset seamlessly across Kaggle Input, local files, and `kagglehub`.
 
