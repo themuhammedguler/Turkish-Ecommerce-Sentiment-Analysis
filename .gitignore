@@ -2,10 +2,21 @@
 *.csv
 *.zip
 
-# Checkpoints and models
+# Model checkpoints, weights, and generated artifacts
+checkpoints/
+saved_model/
+figures/
 results_*/
 logs_*/
 checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Kaggle credentials
+.kaggle/
+kaggle.json
 
 # Jupyter
 .ipynb_checkpoints/
